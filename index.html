@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>
+Student Record Management System
+</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="overlay">
+
+
+<div class="container">
+
+
+<h1>🎓 Student Record Management System</h1>
+
+<p class="subtitle">
+Smart platform to manage student academic records
+</p>
+
+
+
+
+<div class="form-card">
+
+
+<h2>Add Student</h2>
+
+
+<div class="input-group">
+
+
+<input 
+id="name"
+placeholder="Student Name">
+
+
+
+<input 
+id="roll"
+type="number"
+placeholder="Unique Roll Number">
+
+
+
+<input 
+id="marks"
+type="number"
+placeholder="Marks">
+
+
+
+<button onclick="addStudent()">
+Add Student
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="search-card">
+
+
+<h2>Search Records</h2>
+
+
+<div class="input-group">
+
+
+<select id="searchType">
+
+
+<option value="name">
+Search By Name
+</option>
+
+
+<option value="roll">
+Search By Roll Number
+</option>
+
+
+<option value="marks">
+Search By Marks
+</option>
+
+
+<option value="grade">
+Search By Grade
+</option>
+
+
+</select>
+
+
+
+<input 
+id="search"
+placeholder="Enter search value..."
+onkeyup="searchStudent()">
+
+
+
+<button onclick="clearSearch()">
+Clear
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="dashboard">
+
+
+<div class="stat-card">
+
+<h3>Total Students</h3>
+
+<span id="total">
+0
+</span>
+
+
+</div>
+
+
+
+
+<div class="stat-card">
+
+
+<h3>Failed Students</h3>
+
+<span id="failed">
+0
+</span>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="table-card">
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Roll No</th>
+
+<th>Marks</th>
+
+<th>Grade</th>
+
+<th>Action</th>
+
+
+</tr>
+
+</thead>
+
+
+
+<tbody id="studentTable">
+
+
+</tbody>
+
+
+</table>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
